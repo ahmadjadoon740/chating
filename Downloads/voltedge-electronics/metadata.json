@@ -1,0 +1,9 @@
+
+{
+  "name": "VoltEdge Electronics",
+  "description": "A high-end, professional electronics e-commerce store featuring a Gemini-powered shopping assistant for intelligent product discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
